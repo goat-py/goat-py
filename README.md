@@ -33,6 +33,11 @@
   <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker">
 </p>
 
+##  Currently learning
+<p>
+<img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust">
+</p>
+
 **Machine learning:** classification · regression · time-series forecasting · NLP (TF-IDF) · anomaly detection · ensembles · hyperparameter tuning (Optuna) · cross-validation
 **Responsible ML:** SHAP explainability · probability calibration · cost-based thresholds · fairness audits · leakage tests
 
