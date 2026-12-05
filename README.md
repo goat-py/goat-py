@@ -40,6 +40,6 @@
 </p>
 
 **Machine learning:** classification · regression · time-series forecasting · NLP (TF-IDF) · anomaly detection · ensembles · hyperparameter tuning (Optuna) · cross-validation
-/n**Responsible ML:** SHAP explainability · probability calibration · cost-based thresholds · fairness audits · leakage tests
+<br>**Responsible ML:** SHAP explainability · probability calibration · cost-based thresholds · fairness audits · leakage tests
 
 <p align="center"><i>Thanks for stopping by. If something here looks interesting, let's talk.</i></p>
