@@ -3,7 +3,7 @@
 
 <p align="center">
   I'm a <b>ML Engineer</b> <br>
-  I build models that are accurate, explainable and honestly evaluated —
+  I build models that are accurate, explainable and honestly evaluated -
 and I ship the engineering around them: RAG evaluation, security checks, OSS tooling.</b>.
 </p>
 
