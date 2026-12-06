@@ -39,7 +39,4 @@
 <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust">
 </p>
 
-**Machine learning:** classification · regression · time-series forecasting · NLP (TF-IDF) · anomaly detection · ensembles · hyperparameter tuning (Optuna) · cross-validation
-<br>**Responsible ML:** SHAP explainability · probability calibration · cost-based thresholds · fairness audits · leakage tests
-
 <p align="center"><i>Thanks for stopping by. If something here looks interesting, let's talk.</i></p>
