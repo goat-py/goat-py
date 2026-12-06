@@ -3,7 +3,7 @@
 
 <p align="center">
   I'm a <b>ML Engineer</b> <br>
-  I build machine learning models that are <b>accurate, explainable and honestly evaluated</b>.
+  I build machine learning models(and much more) that are <b>accurate, explainable and honestly evaluated</b>.
 </p>
 
 <p align="center">
