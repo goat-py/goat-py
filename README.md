@@ -28,7 +28,6 @@ and I ship the engineering around them: RAG evaluation, security checks, OSS too
   <img src="https://img.shields.io/badge/XGBoost-337AB7?style=flat-square" alt="XGBoost">
   <img src="https://img.shields.io/badge/LightGBM-02B875?style=flat-square" alt="LightGBM">
   <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" alt="TensorFlow">
-  <img src="https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white" alt="Keras">
   <img src="https://img.shields.io/badge/Plotly-3F4F75?style=flat-square&logo=plotly&logoColor=white" alt="Plotly">
   <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white" alt="Jupyter">
   <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git">
